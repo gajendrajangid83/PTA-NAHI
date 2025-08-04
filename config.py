@@ -8,8 +8,9 @@ class Config(object):
     # get a token from @BotFather
     pass
     """
-    BOT_TOKEN = os.environ.get("BOT_TOKEN", "5977243533:AAH0Fbk_s09xcGi7O_ACJO1dVKrwTbYFWlk")
-    API_ID = int(os.environ["API_ID", 23442389]
-    API_HASH = os.environ["API_HASH", "70490ec8a810932cb5cb7f9d6a839ee0"]
+    BOT_TOKEN = os.environ.get("BOT_TOKEN", "8379334521:AAGNGZ3rScMleN-lg2O8wCz8t_-do0fWs24")
+    API_ID = int(os.environ["API_ID", "21157244"]
+    API_HASH = os.environ["API_HASH", "4981c2699bd91c7db836ec8f77e5b0f0"]
     AUTH_USERS = "5448647404 """
+
 
